@@ -1,0 +1,8 @@
+{
+  "tool": "Toolcraft design utility — planned",
+  "output": "public/mesh.svg",
+  "palette": ["#f5e9d4", "#9b6829", "#b9b9f9", "#533afd", "#ea2261", "#f96bee"],
+  "containsCitizenData": false,
+  "runtimeRequirement": false,
+  "currentMeshOrigin": "Original SVG authored directly; not Toolcraft-generated"
+}
